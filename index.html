@@ -167,10 +167,19 @@
   }
 
   /* ---- 1. CHARGER CLUB HERO BANNER ---- */
+  #ccs-baseball-hub {
+    --ccs-hero-bg: url("assets/07_chargers_season_kickoff_banner.jpg");
+  }
+
   #ccs-baseball-hub .ccs-hero {
-    background: linear-gradient(135deg, var(--ccs-navy-deep) 0%, var(--ccs-navy-mid) 100%);
+    background-image:
+      linear-gradient(105deg, rgba(7, 23, 45, 0.90) 0%, rgba(11, 31, 58, 0.72) 55%, rgba(7, 23, 45, 0.45) 100%),
+      var(--ccs-hero-bg);
+    background-size: cover;
+    background-position: center 30%;
+    background-color: var(--ccs-navy-deep);
     color: var(--ccs-white);
-    padding: 44px 20px 40px;
+    padding: 64px 20px 58px;
     border-bottom: 4px solid var(--ccs-gold-dark);
     position: relative;
     overflow: hidden;
@@ -260,21 +269,12 @@
   }
 
   #ccs-baseball-hub .ccs-hero-card {
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(230, 198, 128, 0.35);
+    background: rgba(7, 23, 45, 0.74);
+    border: 1px solid rgba(230, 198, 128, 0.45);
     border-radius: 14px;
-    padding: 20px;
-    backdrop-filter: blur(4px);
-  }
-
-  #ccs-baseball-hub .ccs-hero-card img.ccs-banner-img {
-    width: 100%;
-    height: 170px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 14px;
-    display: block;
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 20px 22px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
   }
 
   #ccs-baseball-hub .ccs-quick-facts {
@@ -802,14 +802,6 @@
       </div>
 
       <div class="ccs-hero-card">
-        <!-- Webmaster: upload your Charger Club / Kickoff banner to Squarespace and paste the URL below -->
-        <img
-          id="ccs-hero-banner-img"
-          class="ccs-banner-img"
-          src="assets/07_chargers_season_kickoff_banner.jpg"
-          alt="CCS Chargers Middle School Baseball"
-          onerror="this.style.display='none'"
-        />
         <ul class="ccs-quick-facts">
           <li><strong>Head Coach:</strong> <a href="mailto:rgernhardt@ccs-chargers.org">Rick Gernhardt</a> (MS Head Coach)</li>
           <li><strong>Practices Start:</strong> Jan 4 &bull; Mon, Tue &amp; Thu, 3:30–5:30 PM</li>
