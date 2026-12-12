@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BASEBALL | Community Christian School (Local Preview)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Poppins", "Urbanist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #07172d;
+      color: #ffffff;
+    }
+    /* Simulated CCS Squarespace Header */
+    .sim-header {
+      background: #07172d;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .sim-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .sim-brand img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+    .sim-nav {
+      display: flex;
+      gap: 22px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+    }
+    .sim-nav a {
+      color: #e6eef8;
+      text-decoration: none;
+    }
+    .sim-cal-btn {
+      border: 1.5px solid #e6c680;
+      color: #e6c680;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .preview-banner {
+      background: #153560;
+      color: #e6c680;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      letter-spacing: 0.4px;
+    }
+    /* Simulated CCS Squarespace Footer */
+    .sim-footer {
+      background: #07172d;
+      color: #dbe5f1;
+      padding: 36px 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 13px;
+    }
+    .sim-footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: center;
+    }
+    .sim-footer strong { color: #e6c680; }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">
+    LOCAL PREVIEW — Simulated CCS Header &amp; Footer wrapping your Squarespace Code Block (embed-snippet.html)
+  </div>
+
+  <header class="sim-header">
+    <a class="sim-brand" href="https://www.myccs.org/" target="_blank" rel="noopener">
+      <img src="assets/ccs_crest_crop.png" alt="CCS Crest" />
+      <span>Community Christian School</span>
+    </a>
+    <nav class="sim-nav">
+      <a href="https://www.myccs.org/">HOME</a>
+      <a href="https://www.myccs.org/">ABOUT US</a>
+      <a href="https://www.myccs.org/admissions">ADMISSIONS</a>
+      <a href="https://www.myccs.org/">COMMUNITY</a>
+    </nav>
+    <a class="sim-cal-btn" href="https://www.myccs.org/calendar">Calendar</a>
+  </header>
+
+  <main id="preview-mount">
+<!--
+  =============================================================================
+  CCS CHARGERS BASEBALL — SQUARESPACE CODE BLOCK EMBED SNIPPET
+  =============================================================================
+  INSTRUCTIONS FOR WEBMASTER:
+  1. Keep the existing CCS site Header and Footer intact.
+  2. On the /baseball page, replace the body content with a single Squarespace
+     "Code Block" and paste this entire file into it.
+  3. All CSS is strictly scoped to #ccs-baseball-hub so it will not affect
+     the school's header, footer, or other pages.
+  4. WEEKLY UPDATES (Coach / Webmaster):
+     Edit the `WEEKLY_UPDATES` object in the <script> section at the bottom
+     to update fundraiser progress, practice alerts, or YouTube drill videos.
+  =============================================================================
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Urbanist:wght@500;700;800;900&display=swap" rel="stylesheet" />
+
+<style>
+  #ccs-baseball-hub {
+    --ccs-navy: #0b1f3a;
+    --ccs-navy-deep: #07172d;
+    --ccs-navy-mid: #153560;
+    --ccs-gold: #e6c680;
+    --ccs-gold-dark: #c5a059;
+    --ccs-white: #ffffff;
+    --ccs-ice: #f4f7fb;
+    --ccs-border: #d5dfec;
+    --ccs-text: #10243e;
+    --ccs-muted: #4f6782;
+    --ccs-green: #198754;
+    --ccs-green-bright: #28a745;
+
+    font-family: "Poppins", "Urbanist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--ccs-text);
+    background: var(--ccs-white);
+    line-height: 1.5;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #ccs-baseball-hub *,
+  #ccs-baseball-hub *::before,
+  #ccs-baseball-hub *::after {
+    box-sizing: border-box;
+  }
+
+  #ccs-baseball-hub a {
+    color: inherit;
+  }
+
+  #ccs-baseball-hub .ccs-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* ---- 1. CHARGER CLUB HERO BANNER ---- */
+  #ccs-baseball-hub .ccs-hero {
+    background: linear-gradient(135deg, var(--ccs-navy-deep) 0%, var(--ccs-navy-mid) 100%);
+    color: var(--ccs-white);
+    padding: 44px 20px 40px;
+    border-bottom: 4px solid var(--ccs-gold-dark);
+    position: relative;
+    overflow: hidden;
+  }
+
+  #ccs-baseball-hub .ccs-hero-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.9fr;
+    gap: 28px;
+    align-items: center;
+  }
+
+  #ccs-baseball-hub .ccs-eyebrow {
+    display: inline-block;
+    background: rgba(230, 198, 128, 0.16);
+    border: 1px solid var(--ccs-gold-dark);
+    color: var(--ccs-gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+
+  #ccs-baseball-hub .ccs-hero h1 {
+    font-family: "Urbanist", "Poppins", sans-serif;
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+    color: var(--ccs-white);
+  }
+
+  #ccs-baseball-hub .ccs-hero h1 span {
+    color: var(--ccs-gold);
+  }
+
+  #ccs-baseball-hub .ccs-hero p {
+    font-size: 15.5px;
+    color: #dbe5f1;
+    margin: 0 0 20px;
+    max-width: 600px;
+  }
+
+  #ccs-baseball-hub .ccs-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  #ccs-baseball-hub .ccs-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+
+  #ccs-baseball-hub .ccs-btn:hover {
+    transform: translateY(-1px);
+  }
+
+  #ccs-baseball-hub .ccs-btn-gold {
+    background: var(--ccs-gold);
+    color: var(--ccs-navy-deep);
+  }
+
+  #ccs-baseball-hub .ccs-btn-outline {
+    background: transparent;
+    border-color: var(--ccs-gold);
+    color: var(--ccs-gold);
+  }
+
+  #ccs-baseball-hub .ccs-btn-navy {
+    background: var(--ccs-navy);
+    color: var(--ccs-white);
+  }
+
+  #ccs-baseball-hub .ccs-hero-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(230, 198, 128, 0.35);
+    border-radius: 14px;
+    padding: 20px;
+    backdrop-filter: blur(4px);
+  }
+
+  #ccs-baseball-hub .ccs-hero-card img.ccs-banner-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    display: block;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  #ccs-baseball-hub .ccs-quick-facts {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 13.5px;
+    color: #e6eef8;
+  }
+
+  #ccs-baseball-hub .ccs-quick-facts li {
+    padding: 5px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  #ccs-baseball-hub .ccs-quick-facts li:last-child {
+    border-bottom: none;
+  }
+
+  #ccs-baseball-hub .ccs-quick-facts strong {
+    color: var(--ccs-gold);
+  }
+
+  /* ---- 2. PRACTICE & WEATHER ALERT BAR ---- */
+  #ccs-baseball-hub .ccs-alert-bar {
+    background: #fff8e6;
+    border-bottom: 1.5px solid #e7cf93;
+    color: #5b430e;
+    padding: 12px 20px;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+
+  #ccs-baseball-hub .ccs-alert-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  #ccs-baseball-hub .ccs-alert-badge {
+    background: var(--ccs-navy);
+    color: var(--ccs-gold);
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    margin-right: 8px;
+  }
+
+  /* ---- SHARED SECTION STYLES ---- */
+  #ccs-baseball-hub .ccs-section {
+    padding: 44px 20px;
+  }
+
+  #ccs-baseball-hub .ccs-section-ice {
+    background: var(--ccs-ice);
+  }
+
+  #ccs-baseball-hub .ccs-section-navy {
+    background: var(--ccs-navy);
+    color: var(--ccs-white);
+  }
+
+  #ccs-baseball-hub .ccs-sec-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  #ccs-baseball-hub .ccs-sec-head h2 {
+    font-family: "Urbanist", "Poppins", sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin: 0 0 4px;
+  }
+
+  #ccs-baseball-hub .ccs-sec-head p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--ccs-muted);
+  }
+
+  #ccs-baseball-hub .ccs-section-navy .ccs-sec-head p {
+    color: #c7d5e7;
+  }
+
+  /* ---- 3. CHARGER CLUB FUNDRAISER TRACKER ---- */
+  #ccs-baseball-hub .ccs-thermo-card {
+    background: var(--ccs-white);
+    border: 1.5px solid var(--ccs-border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 14px rgba(11, 31, 58, 0.05);
+  }
+
+  #ccs-baseball-hub .ccs-thermo-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  #ccs-baseball-hub .ccs-thermo-amount {
+    font-size: 26px;
+    font-weight: 900;
+    color: var(--ccs-navy);
+  }
+
+  #ccs-baseball-hub .ccs-thermo-amount span {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ccs-muted);
+  }
+
+  #ccs-baseball-hub .ccs-thermo-updated {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ccs-green);
+    background: #eaf7ee;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  #ccs-baseball-hub .ccs-thermo-track {
+    height: 28px;
+    background: #e1e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1.5px solid #b8c6d8;
+  }
+
+  #ccs-baseball-hub .ccs-thermo-fill {
+    height: 100%;
+    min-width: 58px;
+    background: linear-gradient(90deg, #6bd17e 0%, #28a745 55%, #15732d 100%);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 12px;
+    transition: width 0.4s ease;
+  }
+
+  #ccs-baseball-hub .ccs-thermo-scale {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--ccs-muted);
+    margin-top: 6px;
+  }
+
+  #ccs-baseball-hub .ccs-fund-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 14px;
+  }
+
+  #ccs-baseball-hub .ccs-fund-card {
+    background: var(--ccs-white);
+    border: 1.5px solid var(--ccs-border);
+    border-radius: 12px;
+    padding: 15px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  #ccs-baseball-hub .ccs-fund-card.featured {
+    grid-column: 1 / -1;
+    background: #fffdf7;
+    border-color: var(--ccs-gold-dark);
+  }
+
+  #ccs-baseball-hub .ccs-fund-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 5px;
+  }
+
+  #ccs-baseball-hub .ccs-fund-name {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--ccs-navy);
+  }
+
+  #ccs-baseball-hub .ccs-fund-price {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--ccs-green);
+    white-space: nowrap;
+  }
+
+  #ccs-baseball-hub .ccs-fund-desc {
+    font-size: 13px;
+    color: #3d526b;
+    margin-bottom: 10px;
+  }
+
+  #ccs-baseball-hub .ccs-mini-track {
+    height: 10px;
+    background: #e6ecf3;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-bottom: 6px;
+  }
+
+  #ccs-baseball-hub .ccs-mini-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #52c468, #198754);
+  }
+
+  #ccs-baseball-hub .ccs-fund-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--ccs-muted);
+  }
+
+  #ccs-baseball-hub .ccs-chip {
+    display: inline-block;
+    background: #eef3f9;
+    border: 1px solid #c6d4e6;
+    border-radius: 5px;
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--ccs-navy);
+  }
+
+  #ccs-baseball-hub .ccs-give-box {
+    margin-top: 18px;
+    background: var(--ccs-navy);
+    color: var(--ccs-white);
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  #ccs-baseball-hub .ccs-give-box h3 {
+    margin: 0 0 3px;
+    font-size: 15px;
+    color: var(--ccs-gold);
+    text-transform: uppercase;
+  }
+
+  #ccs-baseball-hub .ccs-give-box p {
+    margin: 0;
+    font-size: 13.5px;
+    color: #dbe5f1;
+  }
+
+  /* ---- 4. INTERACTIVE 2027 SCHEDULE ---- */
+  #ccs-baseball-hub .ccs-filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  #ccs-baseball-hub .ccs-filter-btn {
+    background: var(--ccs-ice);
+    color: var(--ccs-navy);
+    border: 1.5px solid var(--ccs-border);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  #ccs-baseball-hub .ccs-filter-btn.active {
+    background: var(--ccs-navy);
+    color: var(--ccs-gold);
+    border-color: var(--ccs-navy);
+  }
+
+  #ccs-baseball-hub .ccs-sched-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+    gap: 12px;
+  }
+
+  #ccs-baseball-hub .ccs-game-card {
+    border: 1.5px solid var(--ccs-border);
+    border-radius: 12px;
+    padding: 12px 14px;
+    background: var(--ccs-white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  #ccs-baseball-hub .ccs-game-info {
+    min-width: 0;
+    flex: 1;
+  }
+
+  #ccs-baseball-hub .ccs-game-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  #ccs-baseball-hub .ccs-opp-logo {
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+  }
+
+  #ccs-baseball-hub .ccs-game-date {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ccs-navy);
+    letter-spacing: 0.3px;
+  }
+
+  #ccs-baseball-hub .ccs-game-opp {
+    font-size: 14.5px;
+    font-weight: 800;
+    color: var(--ccs-navy-mid);
+    margin: 2px 0;
+  }
+
+  #ccs-baseball-hub .ccs-game-loc {
+    font-size: 12px;
+    color: var(--ccs-muted);
+    font-weight: 600;
+  }
+
+  #ccs-baseball-hub .ccs-ha-badge {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  #ccs-baseball-hub .ccs-ha-home {
+    background: var(--ccs-navy);
+    color: var(--ccs-gold);
+  }
+
+  #ccs-baseball-hub .ccs-ha-away {
+    background: #e2eaf4;
+    color: var(--ccs-navy-mid);
+  }
+
+  /* ---- 5. PLAYER TRAINING VIDEO HUB ---- */
+  #ccs-baseball-hub .ccs-practice-focus {
+    background: #eef4fb;
+    border-left: 4px solid var(--ccs-navy);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    font-size: 13.5px;
+  }
+
+  #ccs-baseball-hub .ccs-video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 16px;
+  }
+
+  #ccs-baseball-hub .ccs-video-card {
+    background: var(--ccs-white);
+    border: 1.5px solid var(--ccs-border);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #ccs-baseball-hub .ccs-video-frame {
+    position: relative;
+    padding-top: 56.25%;
+    background: var(--ccs-navy-deep);
+  }
+
+  #ccs-baseball-hub .ccs-video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  #ccs-baseball-hub .ccs-video-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    text-align: center;
+    color: #dbe5f1;
+    font-size: 13px;
+  }
+
+  #ccs-baseball-hub .ccs-video-placeholder span {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--ccs-gold);
+    margin-bottom: 6px;
+  }
+
+  #ccs-baseball-hub .ccs-video-body {
+    padding: 14px 16px;
+  }
+
+  #ccs-baseball-hub .ccs-video-tag {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--ccs-navy);
+    background: #e6eef8;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+  }
+
+  #ccs-baseball-hub .ccs-video-body h3 {
+    font-size: 15px;
+    font-weight: 800;
+    margin: 0 0 4px;
+    color: var(--ccs-navy);
+  }
+
+  #ccs-baseball-hub .ccs-video-body p {
+    font-size: 13px;
+    color: var(--ccs-muted);
+    margin: 0;
+  }
+
+  /* ---- 6. ATHLETIC PARTICIPATION & FINALFORMS ---- */
+  #ccs-baseball-hub .ccs-part-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
+  #ccs-baseball-hub .ccs-part-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(230, 198, 128, 0.3);
+    border-radius: 12px;
+    padding: 18px;
+  }
+
+  #ccs-baseball-hub .ccs-part-card h3 {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--ccs-gold);
+    margin: 0 0 8px;
+    text-transform: uppercase;
+  }
+
+  #ccs-baseball-hub .ccs-part-card p {
+    font-size: 13.5px;
+    color: #e4edf8;
+    margin: 0 0 10px;
+  }
+
+  #ccs-baseball-hub .ccs-part-card a {
+    color: var(--ccs-gold);
+    font-weight: 700;
+    text-decoration: underline;
+  }
+
+  @media (max-width: 820px) {
+    #ccs-baseball-hub .ccs-hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<div id="ccs-baseball-hub">
+  <!-- 1. HERO -->
+  <section class="ccs-hero">
+    <div class="ccs-wrap ccs-hero-grid">
+      <div>
+        <span class="ccs-eyebrow">The Charger Club &bull; Inaugural 2027 Season</span>
+        <h1>CCS Chargers <span>Middle School Baseball</span></h1>
+        <p>
+          Community Christian School is proud to launch our inaugural middle school baseball program for 6th–8th graders. Homeschoolers and PEP students are welcome!
+        </p>
+        <div class="ccs-hero-actions">
+          <a class="ccs-btn ccs-btn-gold" href="#ccs-schedule">2027 Schedule</a>
+          <a class="ccs-btn ccs-btn-outline" href="#ccs-fundraiser">Charger Club Fundraiser</a>
+          <a class="ccs-btn ccs-btn-outline" href="#ccs-videos">Player Drill Videos</a>
+          <a class="ccs-btn ccs-btn-outline" href="https://communitychristian-fl.finalforms.com/" target="_blank" rel="noopener">FinalForms</a>
+        </div>
+      </div>
+
+      <div class="ccs-hero-card">
+        <!-- Webmaster: upload your Charger Club / Kickoff banner to Squarespace and paste the URL below -->
+        <img
+          id="ccs-hero-banner-img"
+          class="ccs-banner-img"
+          src="assets/07_chargers_season_kickoff_banner.jpg"
+          alt="CCS Chargers Middle School Baseball"
+          onerror="this.style.display='none'"
+        />
+        <ul class="ccs-quick-facts">
+          <li><strong>Head Coach:</strong> <a href="mailto:rgernhardt@ccs-chargers.org">Rick Gernhardt</a> (MS Head Coach)</li>
+          <li><strong>Practices Start:</strong> Jan 4 &bull; Mon, Tue &amp; Thu, 3:30–5:30 PM</li>
+          <li><strong>Home Field:</strong> Meridian Park (7 Home Dates / 10 Away)</li>
+          <li><strong>Regular Season:</strong> Feb 2 – Apr 9, 2027</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. WEEKLY PRACTICE / WEATHER ALERT -->
+  <div class="ccs-alert-bar">
+    <div class="ccs-wrap ccs-alert-inner">
+      <div>
+        <span class="ccs-alert-badge">Coach's Note</span>
+        <span id="ccs-coach-alert-text">Practices begin January 4 at Meridian Park (Mon/Tue/Thu, 3:30–5:30 PM). Make sure FHSAA forms are uploaded in FinalForms before Day 1!</span>
+      </div>
+      <a href="mailto:rgernhardt@ccs-chargers.org" style="font-weight:700;color:#0b1f3a;">Email Coach Rick &rarr;</a>
+    </div>
+  </div>
+
+  <!-- 3. CHARGER CLUB FUNDRAISER TRACKER -->
+  <section id="ccs-fundraiser" class="ccs-section ccs-section-ice">
+    <div class="ccs-wrap">
+      <div class="ccs-sec-head">
+        <div>
+          <h2>The Charger Club Equipment Fundraiser</h2>
+          <p>Founding-season wish list — updated weekly as families &amp; sponsors claim items.</p>
+        </div>
+        <div style="font-weight:800;font-size:14px;color:var(--ccs-navy);">
+          Campaign Goal: <span style="color:var(--ccs-green);">$7,100</span>
+        </div>
+      </div>
+
+      <div class="ccs-thermo-card">
+        <div class="ccs-thermo-top">
+          <div class="ccs-thermo-amount" id="ccs-raised-display">$0 <span>raised of $7,100 goal</span></div>
+          <div class="ccs-thermo-updated" id="ccs-updated-badge">Updated Weekly</div>
+        </div>
+        <div class="ccs-thermo-track">
+          <div class="ccs-thermo-fill" id="ccs-thermo-fill" style="width: 8%;">0%</div>
+        </div>
+        <div class="ccs-thermo-scale">
+          <span>$0</span>
+          <span>$1,775 (25%)</span>
+          <span>$3,550 (50%)</span>
+          <span>$5,325 (75%)</span>
+          <span>$7,100 (100%)</span>
+        </div>
+      </div>
+
+      <div class="ccs-fund-grid" id="ccs-fund-grid"></div>
+
+      <div class="ccs-give-box">
+        <div>
+          <h3>How to Give &amp; Claim an Item</h3>
+          <p>
+            <strong>1.</strong> Check payable to <strong>Community Christian School</strong> (Memo: <em>MS Baseball — [Item]</em>) or give via <a href="https://www.myccs.org/giving-page" style="color:var(--ccs-gold);font-weight:700;">Support CCS</a>.<br />
+            <strong>2.</strong> Email <a href="mailto:slemay@ccs-chargers.org" style="color:var(--ccs-gold);font-weight:700;">slemay@ccs-chargers.org</a> with your claimed item so we can update the meter!
+          </p>
+        </div>
+        <a class="ccs-btn ccs-btn-gold" href="https://www.myccs.org/giving-page" target="_blank" rel="noopener">Support CCS Online</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. INTERACTIVE 2027 SCHEDULE -->
+  <section id="ccs-schedule" class="ccs-section">
+    <div class="ccs-wrap">
+      <div class="ccs-sec-head">
+        <div>
+          <h2>2027 Game Schedule</h2>
+          <p>17-game-date inaugural schedule (7 Home at Meridian Park / 10 Away). All times ET.</p>
+        </div>
+        <div class="ccs-filter-row">
+          <button class="ccs-filter-btn active" data-sched-filter="all">All Games (17)</button>
+          <button class="ccs-filter-btn" data-sched-filter="home">Home (7)</button>
+          <button class="ccs-filter-btn" data-sched-filter="away">Away (10)</button>
+          <a class="ccs-btn ccs-btn-navy" href="https://www.myccs.org/s/Baseball-Schedule-2027-Printable-for-Website.pdf" target="_blank" rel="noopener" style="padding:7px 14px;font-size:12.5px;">Printable PDF</a>
+        </div>
+      </div>
+
+      <div class="ccs-sched-grid" id="ccs-sched-grid"></div>
+      <p style="margin-top:14px;font-size:12.5px;color:var(--ccs-muted);font-weight:600;">
+        No Games: Spring Break (Mar 15–19) &amp; Good Friday (Mar 26).
+      </p>
+    </div>
+  </section>
+
+  <!-- 5. PLAYER TRAINING VIDEO HUB -->
+  <section id="ccs-videos" class="ccs-section ccs-section-ice">
+    <div class="ccs-wrap">
+      <div class="ccs-sec-head">
+        <div>
+          <h2>Player Drill &amp; Film Room</h2>
+          <p>Watch these short YouTube clips before practice so we hit the field ready to rep.</p>
+        </div>
+        <div class="ccs-filter-row">
+          <button class="ccs-filter-btn active" data-video-filter="all">All Drills</button>
+          <button class="ccs-filter-btn" data-video-filter="baserunning">Base Running</button>
+          <button class="ccs-filter-btn" data-video-filter="fielding">Fielding</button>
+          <button class="ccs-filter-btn" data-video-filter="hitting">Hitting</button>
+        </div>
+      </div>
+
+      <div class="ccs-practice-focus" id="ccs-practice-focus">
+        <strong>Tomorrow's Practice Focus:</strong> Watch the <em>Base Running</em> clip below before arriving at Meridian Park!
+      </div>
+
+      <div class="ccs-video-grid" id="ccs-video-grid"></div>
+    </div>
+  </section>
+
+  <!-- 6. ATHLETIC PARTICIPATION & FINALFORMS -->
+  <section id="ccs-participation" class="ccs-section ccs-section-navy">
+    <div class="ccs-wrap">
+      <div class="ccs-sec-head">
+        <div>
+          <h2 style="color:var(--ccs-gold);">Athletic Participation &amp; Eligibility</h2>
+          <p>Required FHSAA paperwork must be completed in FinalForms before conditioning, practices, or games.</p>
+        </div>
+        <a class="ccs-btn ccs-btn-gold" href="https://communitychristian-fl.finalforms.com/" target="_blank" rel="noopener">Open FinalForms</a>
+      </div>
+
+      <div class="ccs-part-grid">
+        <div class="ccs-part-card">
+          <h3>1. Required FHSAA Forms</h3>
+          <p>
+            Every CCS Middle &amp; High School athlete must have a current
+            <a href="https://fhsaa.com/documents/2025/7/17/EL2_form_2025_07_.pdf" target="_blank" rel="noopener">Physical Form (EL2)</a>
+            and Consent Form (EL3) uploaded in FinalForms. Please do not turn paper forms in to the school or coaches.
+          </p>
+          <p>
+            For PEP &amp; homeschooling athletes, additional forms are required inside FinalForms.
+          </p>
+        </div>
+
+        <div class="ccs-part-card">
+          <h3>2. New 2026–27 EKG Rule</h3>
+          <p>
+            Incoming 9th graders or high school students who have not played interscholastic sports since 9th grade need a one-time EKG screening (effective July 1, 2026).
+          </p>
+          <p>
+            Free/low-cost clinics via <a href="https://www.whoweplayfor.org/heart-screening-registration" target="_blank" rel="noopener">Who We Play For</a> &bull;
+            <a href="https://ccstemp.squarespace.com/s/EL1_ECG_Screening_021126.pdf" target="_blank" rel="noopener">Download EL1 ECG Form</a>
+          </p>
+        </div>
+
+        <div class="ccs-part-card">
+          <h3>3. Registration &amp; Fees</h3>
+          <p>
+            Cost per sport is <strong>$185</strong> for full-time CCS students and <strong>$350</strong> for all other students (homeschool / PEP).
+          </p>
+          <p>
+            Need help registering? View the <a href="https://docs.google.com/document/d/1ZrSp2-MOGGVEUboExnxRdQUHHrnYRFLyAf56qQxMrXY/edit?usp=sharing" target="_blank" rel="noopener">FinalForms Registration Guide</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  (function () {
+    // =========================================================================
+    // WEEKLY_UPDATES: Edit these values each week to keep the page fresh!
+    // =========================================================================
+    var WEEKLY_UPDATES = {
+      lastUpdatedLabel: "Mock Preview • Week 2 (40% Funded)",
+      coachAlert: "Practices begin January 4 at Meridian Park (Mon/Tue/Thu, 3:30–5:30 PM). Make sure FHSAA forms are uploaded in FinalForms before Day 1!",
+      practiceFocus: "Watch the Base Running clip below before arriving at Meridian Park!",
+      fundraiserGoal: 7100,
+      fundraiserItems: [
+        {
+          name: "ATEC M2 Pitching Machine + Rolling Cart Bundle",
+          priceLabel: "$1,850 Total",
+          desc: "Our #1 player-development centerpiece for batting practice and defensive drills. Sponsor a piece and watch the meter climb!",
+          goal: 1850,
+          raised: 750,
+          metaRight: "4 Shares Claimed ($100–$250)",
+          featured: true
+        },
+        {
+          name: "Tanner Heavy Batting Tees (4 Needed)",
+          priceLabel: "$130 each",
+          desc: "One heavy-base tee per batting cage bay ($520 total). Sponsor 1 tee—done!",
+          goal: 520,
+          raised: 260,
+          metaRight: "2 of 4 Tees Claimed"
+        },
+        {
+          name: "JUGS Yellow Dimpled Machine Balls",
+          priceLabel: "$80 / dozen",
+          desc: "3 dozen needed ($240 total) for high-volume cage hitting all season.",
+          goal: 240,
+          raised: 160,
+          metaRight: "2 of 3 Dozen Claimed"
+        },
+        {
+          name: "Flat-Seam Kevlar Machine Balls",
+          priceLabel: "$80 / dozen",
+          desc: "2 dozen needed ($160 total) for realistic infield & outfield machine drills.",
+          goal: 160,
+          raised: 80,
+          metaRight: "1 of 2 Dozen Claimed"
+        },
+        {
+          name: "Leather Practice & Game Baseballs",
+          priceLabel: "$200 / bucket",
+          desc: "2 buckets needed ($400 total): 1 game-ball bucket + 1 practice/fungo bucket.",
+          goal: 400,
+          raised: 200,
+          metaRight: "1 of 2 Buckets Claimed"
+        },
+        {
+          name: "Official Chargers Team Hats",
+          priceLabel: "$1,980 Total",
+          desc: "Outfitting our entire founding roster in official CCS Chargers game caps.",
+          goal: 1980,
+          raised: 940,
+          metaRight: "9 Shares Claimed"
+        },
+        {
+          name: "Season Umpire Fees & Field Gear",
+          priceLabel: "$1,950 Total",
+          desc: "FHSAA umpires ($1,480) plus team wagon, coach helmets, buckets & fungo ($470).",
+          goal: 1950,
+          raised: 450,
+          metaRight: "3 Games Sponsored ($150)"
+        }
+      ],
+      // Add YouTube Video IDs (the 11-character code after v=) when ready!
+      videos: [
+        {
+          category: "baserunning",
+          tag: "Base Running",
+          title: "Rounding First & Reading Dirt Balls",
+          desc: "How to take a tight turn at first base and read balls in the dirt on secondary leads.",
+          channel: "Mock YouTube • IMG Academy Drills",
+          duration: "4:18",
+          youtubeId: ""
+        },
+        {
+          category: "fielding",
+          tag: "Fielding",
+          title: "Infield Prep Step & Ground Ball Footwork",
+          desc: "Getting in rhythm on the pitch and working through the ball toward first base.",
+          channel: "Mock YouTube • Antonelli Baseball",
+          duration: "5:42",
+          youtubeId: ""
+        },
+        {
+          category: "hitting",
+          tag: "Hitting",
+          title: "Balanced Stance & Two-Strike Approach",
+          desc: "Staying short to the ball, driving the middle of the field, and battling with two strikes.",
+          channel: "Mock YouTube • Ultimate Baseball Training",
+          duration: "6:05",
+          youtubeId: ""
+        }
+      ]
+    };
+
+    var LOGO_BASE_URL = "assets/shadow_logos/";
+
+    var SCHEDULE_GAMES = [
+      { date: "TUE FEB 2 • 4:00 PM", opp: "vs. Wakulla Christian Saints", loc: "Meridian Park", type: "home", logo: "Wakulla Christian Saints.png" },
+      { date: "FRI FEB 5 • 4:00 PM", opp: "@ Wakulla Christian (DH?)", loc: "Crawfordville, FL", type: "away", logo: "Wakulla Christian Saints.png" },
+      { date: "TUE FEB 9 • 4:00 PM", opp: "vs. Maclay Marauders", loc: "Meridian Park", type: "home", logo: "Maclay Marauders.png" },
+      { date: "THU FEB 11 • 4:00 PM", opp: "vs. Trinity Catholic Knights", loc: "Meridian Park", type: "home", logo: "Trinity Catholic Knights.png" },
+      { date: "TUE FEB 16 • 4:00 PM", opp: "@ Holy Comforter (HCES-B)", loc: "HCES • Tallahassee", type: "away", logo: "HCES Crusaders.png" },
+      { date: "THU FEB 18 • 4:00 PM", opp: "vs. Holy Comforter (HCES-B)", loc: "Meridian Park", type: "home", logo: "HCES Crusaders.png" },
+      { date: "FRI FEB 26 • 4:00 PM", opp: "vs. Aucilla Christian A/B (DH)", loc: "Meridian Park", type: "home", logo: "Aucilla Christian Warriors.png" },
+      { date: "MON MAR 1 • 4:30 PM", opp: "vs. Brookwood Warriors", loc: "Meridian Park", type: "home", logo: "Brookwood Warriors.png" },
+      { date: "THU MAR 4 • 4:00 PM", opp: "vs. Trinity Catholic Knights", loc: "Meridian Park", type: "home", logo: "Trinity Catholic Knights.png" },
+      { date: "TUE MAR 9 • 4:00 PM", opp: "@ Maclay Marauders", loc: "Maclay • Tallahassee", type: "away", logo: "Maclay Marauders.png" },
+      { date: "THU MAR 11 • 4:00 PM", opp: "@ Holy Comforter (HCES-B)", loc: "HCES • Tallahassee", type: "away", logo: "HCES Crusaders.png" },
+      { date: "FRI MAR 12 • 4:30 PM", opp: "@ Spring Creek Stallions", loc: "Bainbridge, GA", type: "away", logo: "Spring Creek Stallions.png" },
+      { date: "MON MAR 22 • 4:30 PM", opp: "@ Brookwood Warriors", loc: "Thomasville, GA", type: "away", logo: "Brookwood Warriors.png" },
+      { date: "TUE MAR 23 • 4:00 PM", opp: "@ Valwood Valiants", loc: "Hahira, GA", type: "away", logo: "Valwood Valiants.png" },
+      { date: "THU MAR 25 • 4:30 PM", opp: "@ Havana Magnet Eagles", loc: "Havana, FL", type: "away", logo: "Havana Magnet Eagles.png" },
+      { date: "MON MAR 29 • 4:30 PM", opp: "@ Spring Creek Stallions", loc: "Bainbridge, GA", type: "away", logo: "Spring Creek Stallions.png" },
+      { date: "FRI APR 9 • 4:30 PM", opp: "@ Havana Magnet Eagles", loc: "Havana, FL", type: "away", logo: "Havana Magnet Eagles.png" }
+    ];
+
+    // Render Alerts
+    var alertEl = document.getElementById("ccs-coach-alert-text");
+    if (alertEl) alertEl.textContent = WEEKLY_UPDATES.coachAlert;
+
+    var focusEl = document.getElementById("ccs-practice-focus");
+    if (focusEl) focusEl.innerHTML = "<strong>Tomorrow's Practice Focus:</strong> " + WEEKLY_UPDATES.practiceFocus;
+
+    // Render Fundraiser
+    var totalRaised = WEEKLY_UPDATES.fundraiserItems.reduce(function (sum, item) {
+      return sum + (item.raised || 0);
+    }, 0);
+    var pct = Math.min(100, Math.round((totalRaised / WEEKLY_UPDATES.fundraiserGoal) * 100));
+
+    var raisedDisp = document.getElementById("ccs-raised-display");
+    if (raisedDisp) {
+      raisedDisp.innerHTML = "$" + totalRaised.toLocaleString() + " <span>raised of $" + WEEKLY_UPDATES.fundraiserGoal.toLocaleString() + " goal</span>";
+    }
+    var updatedBadge = document.getElementById("ccs-updated-badge");
+    if (updatedBadge) updatedBadge.textContent = WEEKLY_UPDATES.lastUpdatedLabel;
+
+    var fillEl = document.getElementById("ccs-thermo-fill");
+    if (fillEl) {
+      fillEl.style.width = Math.max(8, pct) + "%";
+      fillEl.textContent = pct + "%";
+    }
+
+    var fundGrid = document.getElementById("ccs-fund-grid");
+    if (fundGrid) {
+      fundGrid.innerHTML = WEEKLY_UPDATES.fundraiserItems.map(function (item) {
+        var itemPct = Math.min(100, Math.round(((item.raised || 0) / item.goal) * 100));
+        return (
+          '<div class="ccs-fund-card' + (item.featured ? " featured" : "") + '">' +
+            '<div>' +
+              '<div class="ccs-fund-top">' +
+                '<span class="ccs-fund-name">' + item.name + '</span>' +
+                '<span class="ccs-fund-price">' + item.priceLabel + '</span>' +
+              '</div>' +
+              '<p class="ccs-fund-desc">' + item.desc + '</p>' +
+            '</div>' +
+            '<div>' +
+              '<div class="ccs-mini-track"><div class="ccs-mini-fill" style="width:' + itemPct + '%;"></div></div>' +
+              '<div class="ccs-fund-meta">' +
+                '<span>$' + (item.raised || 0).toLocaleString() + ' / $' + item.goal.toLocaleString() + '</span>' +
+                '<span>' + item.metaRight + '</span>' +
+              '</div>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join("");
+    }
+
+    // Render Schedule
+    var schedGrid = document.getElementById("ccs-sched-grid");
+    function renderSchedule(filter) {
+      if (!schedGrid) return;
+      var items = SCHEDULE_GAMES.filter(function (g) {
+        return filter === "all" || g.type === filter;
+      });
+      schedGrid.innerHTML = items.map(function (g) {
+        var badgeClass = g.type === "home" ? "ccs-ha-home" : "ccs-ha-away";
+        var badgeLabel = g.type === "home" ? "Home" : "Away";
+        var logoSrc = g.logo ? LOGO_BASE_URL + encodeURIComponent(g.logo) : "";
+        var logoHtml = logoSrc
+          ? '<img class="ccs-opp-logo" src="' + logoSrc + '" alt="' + g.opp + '" onerror="this.style.display=\'none\'" />'
+          : "";
+        return (
+          '<div class="ccs-game-card">' +
+            '<div class="ccs-game-info">' +
+              '<div class="ccs-game-date">' + g.date + '</div>' +
+              '<div class="ccs-game-opp">' + g.opp + '</div>' +
+              '<div class="ccs-game-loc">' + g.loc + '</div>' +
+            '</div>' +
+            '<div class="ccs-game-right">' +
+              logoHtml +
+              '<span class="ccs-ha-badge ' + badgeClass + '">' + badgeLabel + '</span>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join("");
+    }
+    renderSchedule("all");
+
+    document.querySelectorAll("[data-sched-filter]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.querySelectorAll("[data-sched-filter]").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        renderSchedule(btn.getAttribute("data-sched-filter"));
+      });
+    });
+
+    // Render Videos
+    var videoGrid = document.getElementById("ccs-video-grid");
+    function renderVideos(filter) {
+      if (!videoGrid) return;
+      var items = WEEKLY_UPDATES.videos.filter(function (v) {
+        return filter === "all" || v.category === filter;
+      });
+      videoGrid.innerHTML = items.map(function (v) {
+        var mediaHtml = v.youtubeId
+          ? '<iframe src="https://www.youtube.com/embed/' + v.youtubeId + '" title="' + v.title + '" allowfullscreen loading="lazy"></iframe>'
+          : '<div class="ccs-video-placeholder" style="background:linear-gradient(135deg,#07172d 0%,#153560 100%);">' +
+              '<div style="width:52px;height:36px;border-radius:10px;background:#ff0000;display:flex;align-items:center;justify-content:center;margin-bottom:8px;box-shadow:0 4px 12px rgba(0,0,0,0.4);">' +
+                '<div style="width:0;height:0;border-left:14px solid #ffffff;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px;"></div>' +
+              '</div>' +
+              '<span>' + (v.channel || 'YouTube Drill Slot') + ' &bull; ' + (v.duration || '4:30') + '</span>' +
+              '<div style="font-size:12px;color:#dbe5f1;">Ready for YouTube Video ID</div>' +
+            '</div>';
+        return (
+          '<div class="ccs-video-card">' +
+            '<div class="ccs-video-frame">' + mediaHtml + '</div>' +
+            '<div class="ccs-video-body">' +
+              '<span class="ccs-video-tag">' + v.tag + '</span>' +
+              '<h3>' + v.title + '</h3>' +
+              '<p>' + v.desc + '</p>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join("");
+    }
+    renderVideos("all");
+
+    document.querySelectorAll("[data-video-filter]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.querySelectorAll("[data-video-filter]").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        renderVideos(btn.getAttribute("data-video-filter"));
+      });
+    });
+  })();
+</script>
+
+  </main>
+
+  <footer class="sim-footer">
+    <div class="sim-footer-inner">
+      <div>
+        <strong>Lamentations 3:21-24</strong><br />
+        Main Office: 4859 Kerry Forest Parkway, Tallahassee, FL 32309 &bull; 850-893-6628
+      </div>
+      <div>
+        Secondary Office: 4812 Seaton Court, Tallahassee, FL 32309 &bull; 850-893-5219
+      </div>
+    </div>
+  </footer>
+
+  
+</body>
+</html>
